@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-bit-vec = "0.8"
+bit-vec = "0.10"
 rand = "0.9"
 derivative = "2.2"
 anyhow = "1.0"
